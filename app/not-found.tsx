@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Page not found",
     description: "Sorry, this page is not exist",
-    url: `https://notehub.com/not-found`, // вставити свою!!!
+    url: `https://notehub-public.goit.study/not-found`,
     images: [
       {
         url: "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg",
