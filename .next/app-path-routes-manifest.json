@@ -1,0 +1,11 @@
+{
+  "/@modal/(.)notes/[id]/page": "/(.)notes/[id]",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/notes/[id]/page": "/notes/[id]",
+  "/notes/action/create/page": "/notes/action/create",
+  "/notes/filter/[...slug]/page": "/notes/filter/[...slug]",
+  "/notes/filter/page": "/notes/filter",
+  "/page": "/"
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/notes/filter/LayoutNotes.module.css [app-rsc] (css module)"],"sourcesContent":["__turbopack_context__.v({\n  \"container\": \"LayoutNotes-module__Eh5KMq__container\",\n  \"notesWrapper\": \"LayoutNotes-module__Eh5KMq__notesWrapper\",\n  \"sidebar\": \"LayoutNotes-module__Eh5KMq__sidebar\",\n});\n"],"names":[],"mappings":"AAAA;AACA;AACA;AACA;AACA"}},
+    {"offset": {"line": 12, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD/Documents/GitHub/08-zustand/app/notes/filter/layout.tsx"],"sourcesContent":["import css from './LayoutNotes.module.css';\r\n\r\ntype SidebarNotesProps = {\r\n  children: React.ReactNode;\r\n  sidebar: React.ReactNode;\r\n};\r\n\r\nconst NotesLayout = ({ children, sidebar }: SidebarNotesProps) => {\r\n  return (\r\n    <div className={css.container}>\r\n      <aside className={css.sidebar}>{sidebar}</aside>\r\n      <div>{children}</div>\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default NotesLayout;\r\n"],"names":[],"mappings":";;;;;AAAA;;;AAOA,MAAM,cAAc,CAAC,EAAE,QAAQ,EAAE,OAAO,EAAqB;IAC3D,qBACE,8OAAC;QAAI,WAAW,4JAAG,CAAC,SAAS;;0BAC3B,8OAAC;gBAAM,WAAW,4JAAG,CAAC,OAAO;0BAAG;;;;;;0BAChC,8OAAC;0BAAK;;;;;;;;;;;;AAGZ;uCAEe","debugId":null}}]
+}
